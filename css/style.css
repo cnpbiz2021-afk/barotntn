@@ -216,7 +216,7 @@ section{scroll-margin-top:90px}
 .tcard::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(25,8,10,.85) 0%,rgba(25,8,10,.15) 55%,rgba(25,8,10,0) 100%)}
 .tcard:hover img{transform:scale(1.05)}
 .tcard__in{padding:28px 28px 32px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
-.tcard__no{font-family:var(--f-latin);font-style:italic;font-size:16px;color:rgba(255,255,255,.7);margin-bottom:8px}
+.tcard .tcard__no{font-family:var(--f-latin);font-style:italic;font-size:64px;line-height:1;color:rgba(255,255,255,.85);margin:0 0 10px}
 .tcard h3{font-size:22px;font-weight:600;letter-spacing:-0.035em;line-height:1.35}
 .tcard p{font-size:14px;color:rgba(255,255,255,.75);margin-top:8px;line-height:1.6}
 .tcard .arw{width:40px;height:40px;border-radius:50%;background:var(--crimson);display:grid;place-items:center;flex:none;transition:transform .3s}
@@ -230,7 +230,7 @@ section{scroll-margin-top:90px}
 .tcard__top ul{margin-top:22px;border-top:1px solid rgba(255,255,255,.2)}
 .tcard__top li{font-size:14.5px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.88);display:flex;justify-content:space-between}
 .tcard__top li span{color:rgba(255,255,255,.5);font-size:12.5px}
-.tcard__big{font-family:var(--f-latin);font-style:italic;font-size:64px;line-height:1;color:rgba(255,255,255,.22)}
+.tcard .tcard__big{font-family:var(--f-latin);font-style:italic;font-size:64px;line-height:1;color:rgba(255,255,255,.4);margin:0}
 
 .treat__table{margin-top:72px;border-top:1px solid var(--ink)}
 .trow{
@@ -238,7 +238,7 @@ section{scroll-margin-top:90px}
   padding:28px 0;border-bottom:1px solid var(--line);transition:background .25s;
 }
 .trow:hover{background:var(--paper)}
-.trow__no{font-family:var(--f-latin);font-style:italic;font-size:20px;color:var(--crimson);padding-left:8px}
+.trow__no{font-family:var(--f-latin);font-style:italic;font-size:24px;line-height:1.2;color:var(--crimson);padding-left:8px}
 .trow h3{font-size:20px;font-weight:600;letter-spacing:-0.035em}
 .trow p{font-size:15px;color:var(--gray);line-height:1.75}
 .trow__tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;padding-right:8px}
@@ -465,7 +465,9 @@ section{scroll-margin-top:90px}
   .treat__cards{grid-template-columns:1fr}
   .treat__cards .tcard:last-child{display:flex}
   .tcard{min-height:400px}
-  .trow{grid-template-columns:44px 1fr;gap:6px 12px;padding:22px 0}
+  .trow{grid-template-columns:48px 1fr;gap:6px 12px;padding:22px 0}
+  .trow__no{font-size:26px;padding-left:0}
+  .tcard .tcard__big,.tcard .tcard__no{font-size:56px}
   .trow p{grid-column:2}
   .doctors,.facility,.faq{padding:90px 0}
   .doc__plate{right:12px;bottom:12px;padding:14px 18px;min-width:0}
