@@ -141,6 +141,7 @@ section{scroll-margin-top:90px}
 .hero__title em{font-style:normal;font-family:var(--f-serif);font-weight:400;letter-spacing:-0.05em}
 .hero__desc{margin-top:26px;font-size:17px;line-height:1.8;color:rgba(255,255,255,.82);max-width:520px}
 .hero__btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.hero__btns .btn{width:224px;justify-content:space-between}
 
 .hero__foot{
   display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:0 72px 44px;
@@ -447,12 +448,16 @@ section{scroll-margin-top:90px}
   .header .btn{display:none}
   .header{top:20px}
   .header.is-scrolled{top:10px}
-  .hero__body{padding:120px 26px 30px}
+  .hero__body{padding:120px 20px 30px}
   .hero__title{font-size:36px}
   .hero__desc{font-size:15.5px}
   .hero__foot{padding:0 26px 30px}
   .hero__hours{flex-direction:column;gap:12px}
   .btn{height:50px;font-size:14.5px}
+  .hero__btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .hero__btns .btn{width:100%;padding:0 5px 0 14px;gap:6px;font-size:13px;white-space:nowrap;letter-spacing:-0.04em}
+  .hero__btns .btn .arw{width:28px;height:28px}
+  .hero__btns .btn svg{width:13px;height:13px}
   .stats{padding:48px 0 20px}
   .stats__grid{padding-bottom:40px}
   .stat{flex-direction:column;align-items:flex-start;gap:8px}
