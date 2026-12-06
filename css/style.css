@@ -103,17 +103,17 @@ section{scroll-margin-top:90px}
   position:fixed;top:36px;left:0;right:0;z-index:50;margin:0 auto;width:calc(100% - 88px);max-width:1180px;
   transition:top .35s,box-shadow .35s;
   background:#fff;color:var(--ink);border-radius:999px;
-  display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 10px 0 22px;
+  display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 10px 0 30px;
   box-shadow:0 10px 30px -18px rgba(0,0,0,.4);
 }
 .header.is-scrolled{top:14px;box-shadow:0 14px 40px -16px rgba(40,10,12,.35)}
 .brand{display:flex;align-items:center;gap:12px}
-.brand img{height:40px;width:auto}
+.brand img{height:44px;width:auto}
 .brand__txt{display:flex;flex-direction:column;line-height:1.15}
-.brand__ko{font-size:17px;font-weight:800;letter-spacing:-0.045em;color:#58585a}
+.brand__ko{font-size:20px;font-weight:800;letter-spacing:-0.045em;color:#58585a}
 .brand__ko b{color:var(--crimson);font-weight:800}
 .brand__ko i{font-style:normal;color:#b3b3b3}
-.brand__en{font-size:10.5px;color:var(--gray-2);letter-spacing:.02em}
+.brand__en{font-size:11px;color:var(--gray-2);letter-spacing:.02em}
 .gnb{display:flex;gap:34px;font-size:15px;font-weight:500;color:var(--ink-2)}
 .gnb a{position:relative;padding:6px 0}
 .gnb a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--crimson);transform:scaleX(0);transition:transform .25s}
@@ -413,6 +413,7 @@ section{scroll-margin-top:90px}
 @media (max-width:1024px){
   .gnb{display:none}
   .menu-btn{display:block}
+  .header{padding:0 22px 0 28px}
   .gnb.open{
     display:flex;flex-direction:column;gap:0;position:absolute;top:78px;left:0;right:0;background:#fff;
     border-radius:var(--r-md);padding:10px 24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.35);
@@ -441,9 +442,9 @@ section{scroll-margin-top:90px}
   .wrap{padding:0 22px}
   .hero-shell{padding:10px 10px 0}
   .hero{min-height:720px;border-radius:22px}
-  .header{width:calc(100% - 40px);height:60px;padding:0 8px 0 14px}
-  .brand img{height:34px}
-  .brand__ko{font-size:15px}
+  .header{width:calc(100% - 40px);height:60px;padding:0 18px 0 22px}
+  .brand img{height:36px}
+  .brand__ko{font-size:17px}
   .brand__en{display:none}
   .header .btn{display:none}
   .header{top:20px}
