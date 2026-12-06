@@ -86,5 +86,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-# 도메인 확정 후 https://example.com 을 실제 주소로 바꿔 주세요.
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://xn--vb0b43kg4liwf86bot9a.kr/sitemap.xml
