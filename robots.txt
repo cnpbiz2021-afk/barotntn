@@ -1,0 +1,90 @@
+# 부천상동바로튼튼의원 robots.txt
+# 모든 검색엔진과 AI 크롤러의 수집을 허용합니다.
+
+# --- 모든 크롤러 ---
+User-agent: *
+Allow: /
+
+# --- 국내 검색엔진 ---
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+# --- 해외 검색엔진 ---
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# --- AI 크롤러 ---
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+# 도메인 확정 후 https://example.com 을 실제 주소로 바꿔 주세요.
+Sitemap: https://example.com/sitemap.xml

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 도메인 확정 후 https://example.com 을 실제 주소로 모두 바꿔 주세요. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://example.com/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://example.com/assets/img/lobby.webp</image:loc>
+      <image:title>부천상동바로튼튼의원 접수·메인 대기실</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/assets/img/entrance.webp</image:loc>
+      <image:title>부천상동바로튼튼의원 입구 - 정형외과·통증의학과</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/assets/img/dr-kang.webp</image:loc>
+      <image:title>부천상동바로튼튼의원 강성욱 대표원장</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/assets/img/dr-lee.webp</image:loc>
+      <image:title>부천상동바로튼튼의원 이재호 원장</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/assets/img/waiting.webp</image:loc>
+      <image:title>부천상동바로튼튼의원 진료실 대기 공간</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/assets/img/therapy.webp</image:loc>
+      <image:title>부천상동바로튼튼의원 도수·운동치료 센터</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/assets/img/pt-center.webp</image:loc>
+      <image:title>부천상동바로튼튼의원 물리치료센터</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/assets/img/corridor.webp</image:loc>
+      <image:title>부천상동바로튼튼의원 치료실 복도</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/assets/img/map.webp</image:loc>
+      <image:title>부천상동바로튼튼의원 오시는 길 - 7호선 상동역 3번 출구</image:title>
+    </image:image>
+  </url>
+</urlset>
