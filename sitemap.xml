@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://xn--vb0b43kg4liwf86bot9a.kr/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -41,6 +41,86 @@
     <image:image>
       <image:loc>https://xn--vb0b43kg4liwf86bot9a.kr/assets/img/map.webp</image:loc>
       <image:title>부천상동바로튼튼의원 오시는 길 - 7호선 상동역 3번 출구</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xn--vb0b43kg4liwf86bot9a.kr/sangdong-orthopedics/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://xn--vb0b43kg4liwf86bot9a.kr/assets/img/entrance.webp</image:loc>
+      <image:title>상동 정형외과 진료 안내 - 부천상동바로튼튼의원 입구</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xn--vb0b43kg4liwf86bot9a.kr/herniated-disc/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://xn--vb0b43kg4liwf86bot9a.kr/assets/img/waiting.webp</image:loc>
+      <image:title>허리디스크 진료 - 부천상동바로튼튼의원</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xn--vb0b43kg4liwf86bot9a.kr/neck-disc/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://xn--vb0b43kg4liwf86bot9a.kr/assets/img/corridor.webp</image:loc>
+      <image:title>목디스크 진료 - 부천상동바로튼튼의원</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xn--vb0b43kg4liwf86bot9a.kr/spinal-stenosis/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://xn--vb0b43kg4liwf86bot9a.kr/assets/img/lobby.webp</image:loc>
+      <image:title>척추관협착증 진료 - 부천상동바로튼튼의원</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xn--vb0b43kg4liwf86bot9a.kr/shoulder-pain/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://xn--vb0b43kg4liwf86bot9a.kr/assets/img/pt-center.webp</image:loc>
+      <image:title>어깨통증 진료 - 부천상동바로튼튼의원 물리치료센터</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xn--vb0b43kg4liwf86bot9a.kr/knee-pain/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://xn--vb0b43kg4liwf86bot9a.kr/assets/img/corridor.webp</image:loc>
+      <image:title>무릎통증 진료 - 부천상동바로튼튼의원</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xn--vb0b43kg4liwf86bot9a.kr/manual-therapy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://xn--vb0b43kg4liwf86bot9a.kr/assets/img/therapy.webp</image:loc>
+      <image:title>도수치료 - 부천상동바로튼튼의원 도수치료실</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xn--vb0b43kg4liwf86bot9a.kr/nerve-block/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://xn--vb0b43kg4liwf86bot9a.kr/assets/img/waiting.webp</image:loc>
+      <image:title>신경차단술 - 부천상동바로튼튼의원</image:title>
     </image:image>
   </url>
 </urlset>
